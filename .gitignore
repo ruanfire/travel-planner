@@ -1,0 +1,9 @@
+# 环境变量（用户自己的API Key）
+.env
+
+# 个人行程文档
+travel/*.md
+
+# Python缓存
+__pycache__/
+*.pyc
